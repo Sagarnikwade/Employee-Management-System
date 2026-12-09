@@ -67,6 +67,11 @@ export const HandleUpdateApplicant = async (req, res) => {
         return res.status(500).json({ success: false, message: "Internal Server Error", error: error })
     }
 }
+<<<<<<< Updated upstream
+=======
+// Hello everyone
+// Hi this is sagar
+>>>>>>> Stashed changes
 
 export const HandleDeleteApplicant = async (req, res) => {
     try {
