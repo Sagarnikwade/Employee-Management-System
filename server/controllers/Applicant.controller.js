@@ -68,6 +68,8 @@ export const HandleUpdateApplicant = async (req, res) => {
     }
 }
 
+// Hi this is sagar
+
 export const HandleDeleteApplicant = async (req, res) => {
     try {
         const { applicantID } = req.params
