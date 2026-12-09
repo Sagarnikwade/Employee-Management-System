@@ -1,6 +1,11 @@
 import { Attendance } from "../models/Attendance.model.js"
 import { Employee } from "../models/Employee.model.js"
 
+<<<<<<< Updated upstream
+=======
+// I am snkn from the future
+// hi this is sagar
+>>>>>>> Stashed changes
 export const HandleInitializeAttendance = async (req, res) => {
     try {
         const { employeeID } = req.body
